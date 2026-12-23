@@ -21,7 +21,7 @@ Open `index.html` in a browser, or run `python -m http.server 8000` in the extra
 - `index.html`: profile, projects, experience, skills and links.
 - `styles.css`: layout, colors and responsive design.
 - `script.js`: project filters, mobile menu, active navigation, scroll reveal effects, reading progress and public GitHub repository retrieval.
-- `Sai_Varshith_Resume_Public.pdf`: the supplied résumé, with phone number removed for privacy. Review its contents before publishing, including the contact email and experience claims.
+- `Sai_Varshith_Resume_Public.pdf`: the supplied résumé, with the phone number restored as requested. Review its contents before publishing, including the contact email and experience claims.
 
 The direct repository links for Linear-PBFT and Multi-Paxos come from the provided résumé. Other projects have technical descriptions, not invented repository links. You can add repository URLs when ready. No package installation or build process is required.
 
